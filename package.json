@@ -1,0 +1,32 @@
+{
+  "name": "techbuggs-automate",
+  "version": "1.0.0",
+  "description": "BDD + POM Selenium automation for Techbuggs website",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "cucumber-js --config cucumber.mjs",
+    "test:verbose": "cucumber-js --config cucumber.mjs --format progress --format summary",
+    "test:parallel": "cucumber-js --config cucumber.mjs --parallel 2",
+    "test:headless": "cucumber-js --config cucumber.mjs --world-parameters '{\"headless\": true}'",
+    "clean": "rm -rf reports/ && rm -rf node_modules/",
+    "install:clean": "npm run clean && npm install"
+  },
+  "keywords": [
+    "selenium",
+    "bdd",
+    "pom",
+    "cucumber",
+    "automation",
+    "testing"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "selenium-webdriver": "^4.35.0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "chai": "^6.0.1"
+  }
+}
